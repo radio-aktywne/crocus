@@ -10,7 +10,7 @@ function getDescription({}: ErrorMetadataUtilityInput = {}) {
 }
 
 function getTitle({}: ErrorMetadataUtilityInput = {}) {
-  return "Error • crocus";
+  return "Error • Login";
 }
 
 export default function GlobalError({ reset }: ErrorInput) {

@@ -17,7 +17,7 @@ async function getTitle({}: PageMetadataUtilityInput<
   typeof Schemas.Path,
   typeof Schemas.Query
 >) {
-  return msg({ message: "Error • crocus" });
+  return msg({ message: "Error • Login" });
 }
 
 export async function generateMetadata({

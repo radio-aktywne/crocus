@@ -34,6 +34,9 @@ You can configure the app at runtime using various environment variables:
 - `CROCUS__DEBUG` -
   enable debug mode
   (default: `true`)
+- `CROCUS__LOCALIZATION__LOCALES__DEFAULT` -
+  locale to use when the client accepts none of the supported locales
+  (default: `pl`)
 - `CROCUS__SECRETS__SHARED` -
   shared secret for the app containing 32 characters
   (default: `XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX`)
