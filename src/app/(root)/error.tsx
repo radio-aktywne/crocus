@@ -8,7 +8,7 @@ import { Metadata } from "../../isomorphic/metadata/components/metadata";
 import { RootErrorView } from "./error.view";
 
 function getTitle({}: ErrorMetadataUtilityInput = {}) {
-  return msg({ message: "Error • crocus" });
+  return msg({ message: "Error • Login" });
 }
 
 export default function RootError({ reset }: ErrorInput) {
