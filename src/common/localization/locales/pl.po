@@ -73,7 +73,7 @@ msgstr "Wprowadź jakąś wartość"
 msgid "Error"
 msgstr "Błąd"
 
-#: src/app/(root)/(main)/error/page.tsx:20
+#: src/app/(root)/(main)/error/page.tsx:19
 #: src/app/(root)/error.tsx:11
 msgid "Error • Login"
 msgstr "Błąd • Logowanie"
@@ -103,7 +103,7 @@ msgstr "Strona główna"
 msgid "Invalid input"
 msgstr "Nieprawidłowe dane wejściowe"
 
-#: src/app/(root)/layout.tsx:43
+#: src/app/(root)/layout.tsx:42
 #: src/isomorphic/core/components/flow/error-widget/main.tsx:17
 msgid "Login"
 msgstr "Logowanie"
@@ -132,7 +132,7 @@ msgstr "Wyślij"
 msgid "This page doesn't exist"
 msgstr "Ta strona nie istnieje"
 
-#: src/app/(root)/layout.tsx:37
+#: src/app/(root)/layout.tsx:36
 msgid "Users OIDC auth app 🪪"
 msgstr "Users OIDC auth app 🪪"
 
